@@ -5,7 +5,7 @@ B.Tech CSE (Cybersecurity), 3rd Year — Faculty of Technology, University of De
 
 I spend most of my time building, benchmarking, and testing systems-level security software—from Linux `eBPF LSM/XDP` runtime enforcement and cryptographic software provenance to inline network DLP/IDS gateways and native macOS utilities.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-malikarpit-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malikarpit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-malik--arpit-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malik-arpit/)
 [![Email](https://img.shields.io/badge/Email-malikarpit40%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malikarpit40@gmail.com)
 [![Location](https://img.shields.io/badge/Base-Delhi%2C%20India-1f2937?style=flat-square)](#)
 
@@ -37,4 +37,4 @@ I spend most of my time building, benchmarking, and testing systems-level securi
 - **Summer 2027 & Spring 2027 (remote/Delhi NCR) internships** in **Security Engineering, Systems/Kernel Security, AppSec/NetSec, Research Labs, or Backend/AI Systems**.
 - **Open-source collaborations** around eBPF, runtime security, supply-chain provenance, and developer tooling (LFX / GSoC).
 
-*Polite, curious, and always happy to learn—feel free to reach out via [email](mailto:malikarpit40@gmail.com) or [LinkedIn](https://www.linkedin.com/in/malikarpit).*
+*Polite, curious, and always happy to learn—feel free to reach out via [email](mailto:malikarpit40@gmail.com) or [LinkedIn](https://www.linkedin.com/in/malik-arpit/).*
