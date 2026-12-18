@@ -11,7 +11,7 @@ I build software across **security, networking, systems, AI/ML, and full-stack**
 **AI/ML & Full-Stack**
 - **[Aegion](https://github.com/malikarpit/Aegion)** — Governed multi-agent AI system with cost-aware LLM routing · [lab](https://malikarpit.github.io/Aegion/)
 - **[urban-mobility](https://github.com/malikarpit/urban-mobility)** — ML traffic delay predictor & CO₂-aware route optimizer · [showcase](https://malikarpit.github.io/urban-mobility/)
-- **[cultivax](https://github.com/malikarpit/cultivax)** — Multilingual crop lifecycle intelligence & service platform
+- **[cultivax](https://github.com/malikarpit/cultivax)** — Multilingual crop lifecycle intelligence & service platform · [lab](https://malikarpit.github.io/cultivax/)
 
 **Systems & Performance**
 - **[rookie](https://github.com/malikarpit/rookie-chess-engine)** — Classical C++20 UCI chess engine (~2470 Elo) · [lab](https://malikarpit.github.io/rookie-chess-engine/)
