@@ -9,7 +9,7 @@ I build software across **security, networking, systems, AI/ML, and full-stack**
 - **[imprint](https://github.com/malikarpit/imprint)** — Cryptographic software provenance & integrity CLI · [docs](https://malikarpit.github.io/imprint/)
 
 **AI/ML & Full-Stack**
-- **[Aegion](https://github.com/malikarpit/Aegion)** — Governed multi-agent AI system with cost-aware LLM routing
+- **[Aegion](https://github.com/malikarpit/Aegion)** — Governed multi-agent AI system with cost-aware LLM routing · [lab](https://malikarpit.github.io/Aegion/)
 - **[urban-mobility](https://github.com/malikarpit/urban-mobility)** — ML traffic delay predictor & CO₂-aware route optimizer · [showcase](https://malikarpit.github.io/urban-mobility/)
 - **[cultivax](https://github.com/malikarpit/cultivax)** — Multilingual crop lifecycle intelligence & service platform
 
